@@ -1,0 +1,259 @@
+File 'C:/Qt/Qt5.14.2/Tools/mingw730_64/lib/gcc/x86_64-w64-mingw32/7.3.0/include/c++/bits/predefined_ops.h'
+Lines executed:73.33% of 30
+No branches
+Calls executed:77.78% of 18
+Creating 'predefined_ops.h.gcov'
+
+File 'C:/Qt/Qt5.14.2/Tools/mingw730_64/lib/gcc/x86_64-w64-mingw32/7.3.0/include/c++/bits/stl_algobase.h'
+Lines executed:100.00% of 33
+Branches executed:66.67% of 24
+Taken at least once:54.17% of 24
+Calls executed:64.04% of 114
+Creating 'stl_algobase.h.gcov'
+
+File 'C:/Qt/Qt5.14.2/Tools/mingw730_64/lib/gcc/x86_64-w64-mingw32/7.3.0/include/c++/bits/stl_heap.h'
+Lines executed:0.00% of 48
+Branches executed:0.00% of 86
+Taken at least once:0.00% of 86
+Calls executed:0.00% of 132
+Creating 'stl_heap.h.gcov'
+
+File 'C:/Qt/Qt5.14.2/Tools/mingw730_64/lib/gcc/x86_64-w64-mingw32/7.3.0/include/c++/bits/move.h'
+Lines executed:100.00% of 11
+No branches
+Calls executed:27.27% of 22
+Creating 'move.h.gcov'
+
+File 'C:/Qt/Qt5.14.2/5.14.2/mingw73_64/include/QtCore/qlist.h'
+Lines executed:65.09% of 169
+Branches executed:51.75% of 456
+Taken at least once:28.73% of 456
+Calls executed:36.77% of 775
+Creating 'qlist.h.gcov'
+
+File 'C:/Qt/Qt5.14.2/Tools/mingw730_64/lib/gcc/x86_64-w64-mingw32/7.3.0/include/c++/bits/stl_iterator.h'
+Lines executed:100.00% of 11
+No branches
+Calls executed:80.00% of 15
+Creating 'stl_iterator.h.gcov'
+
+File 'C:/Qt/Qt5.14.2/Tools/mingw730_64/lib/gcc/x86_64-w64-mingw32/7.3.0/include/c++/bits/cpp_type_traits.h'
+Lines executed:100.00% of 2
+No branches
+Calls executed:50.00% of 2
+Creating 'cpp_type_traits.h.gcov'
+
+File 'C:/Qt/Qt5.14.2/Tools/mingw730_64/lib/gcc/x86_64-w64-mingw32/7.3.0/include/c++/bits/stl_algo.h'
+Lines executed:85.39% of 89
+Branches executed:60.19% of 216
+Taken at least once:37.96% of 216
+Calls executed:51.01% of 345
+Creating 'stl_algo.h.gcov'
+
+File 'C:/Qt/Qt5.14.2/5.14.2/mingw73_64/include/QtCore/qmap.h'
+Lines executed:86.96% of 161
+Branches executed:82.47% of 194
+Taken at least once:63.92% of 194
+Calls executed:67.25% of 284
+Creating 'qmap.h.gcov'
+
+File 'C:/Qt/Qt5.14.2/5.14.2/mingw73_64/include/QtCore/qglobal.h'
+Lines executed:100.00% of 5
+Branches executed:100.00% of 2
+Taken at least once:50.00% of 2
+Calls executed:25.00% of 4
+Creating 'qglobal.h.gcov'
+
+File 'C:/Qt/Qt5.14.2/5.14.2/mingw73_64/include/QtCore/qhash.h'
+Lines executed:94.93% of 138
+Branches executed:93.22% of 118
+Taken at least once:69.49% of 118
+Calls executed:81.13% of 106
+Creating 'qhash.h.gcov'
+
+File 'C:/Qt/Qt5.14.2/Tools/mingw730_64/lib/gcc/x86_64-w64-mingw32/7.3.0/include/c++/bits/stl_iterator_base_funcs.h'
+Lines executed:100.00% of 5
+No branches
+Calls executed:83.33% of 12
+Creating 'stl_iterator_base_funcs.h.gcov'
+
+File 'C:/Qt/Qt5.14.2/Tools/mingw730_64/lib/gcc/x86_64-w64-mingw32/7.3.0/include/c++/bits/stl_iterator_base_types.h'
+Lines executed:100.00% of 2
+No branches
+No calls
+Creating 'stl_iterator_base_types.h.gcov'
+
+File 'src/coursemodel.h'
+Lines executed:87.50% of 8
+Branches executed:100.00% of 12
+Taken at least once:50.00% of 12
+Calls executed:42.35% of 85
+Creating 'coursemodel.h.gcov'
+
+File 'C:/Qt/Qt5.14.2/5.14.2/mingw73_64/include/QtCore/qset.h'
+Lines executed:100.00% of 53
+Branches executed:100.00% of 54
+Taken at least once:59.26% of 54
+Calls executed:93.15% of 73
+Creating 'qset.h.gcov'
+
+File 'C:/Qt/Qt5.14.2/5.14.2/mingw73_64/include/QtCore/qcontainertools_impl.h'
+Lines executed:100.00% of 3
+No branches
+Calls executed:83.33% of 12
+Creating 'qcontainertools_impl.h.gcov'
+
+File 'C:/Qt/Qt5.14.2/Tools/mingw730_64/lib/gcc/x86_64-w64-mingw32/7.3.0/include/c++/initializer_list'
+Lines executed:100.00% of 3
+No branches
+Calls executed:77.78% of 18
+Creating 'initializer_list.gcov'
+
+File 'C:/Qt/Qt5.14.2/Tools/mingw730_64/lib/gcc/x86_64-w64-mingw32/7.3.0/include/c++/bits/atomic_base.h'
+Lines executed:0.00% of 8
+No branches
+Calls executed:0.00% of 1
+Creating 'atomic_base.h.gcov'
+
+File 'C:/Qt/Qt5.14.2/5.14.2/mingw73_64/include/QtCore/qatomic_cxx11.h'
+Lines executed:0.00% of 6
+No branches
+Calls executed:0.00% of 2
+Creating 'qatomic_cxx11.h.gcov'
+
+File 'src/coursemodel.cpp'
+Lines executed:100.00% of 364
+Branches executed:89.92% of 2738
+Taken at least once:57.45% of 2738
+Calls executed:80.11% of 2086
+Creating 'coursemodel.cpp.gcov'
+
+File 'C:/Qt/Qt5.14.2/5.14.2/mingw73_64/include/QtCore/qstringliteral.h'
+Lines executed:100.00% of 3
+Branches executed:96.88% of 64
+Taken at least once:48.44% of 64
+Calls executed:48.44% of 64
+Creating 'qstringliteral.h.gcov'
+
+File 'C:/Qt/Qt5.14.2/5.14.2/mingw73_64/include/QtCore/qpair.h'
+Lines executed:0.00% of 3
+Branches executed:0.00% of 2
+Taken at least once:0.00% of 2
+Calls executed:0.00% of 5
+Creating 'qpair.h.gcov'
+
+File 'C:/Qt/Qt5.14.2/Tools/mingw730_64/lib/gcc/x86_64-w64-mingw32/7.3.0/include/c++/bits/stl_pair.h'
+Lines executed:100.00% of 5
+No branches
+Calls executed:100.00% of 19
+Creating 'stl_pair.h.gcov'
+
+File 'C:/Qt/Qt5.14.2/5.14.2/mingw73_64/include/QtCore/qflags.h'
+Lines executed:100.00% of 1
+No branches
+No calls
+Creating 'qflags.h.gcov'
+
+File 'C:/Qt/Qt5.14.2/5.14.2/mingw73_64/include/QtCore/qarraydata.h'
+Lines executed:0.00% of 10
+Branches executed:0.00% of 6
+Taken at least once:0.00% of 6
+Calls executed:0.00% of 5
+Creating 'qarraydata.h.gcov'
+
+File 'C:/Qt/Qt5.14.2/5.14.2/mingw73_64/include/QtCore/qbasicatomic.h'
+Lines executed:0.00% of 3
+No branches
+Calls executed:0.00% of 3
+Creating 'qbasicatomic.h.gcov'
+
+File 'C:/Qt/Qt5.14.2/Tools/mingw730_64/lib/gcc/x86_64-w64-mingw32/7.3.0/include/c++/cmath'
+Lines executed:100.00% of 2
+No branches
+No calls
+Creating 'cmath.gcov'
+
+File 'C:/Qt/Qt5.14.2/5.14.2/mingw73_64/include/QtCore/qjsonobject.h'
+Lines executed:0.00% of 6
+Branches executed:0.00% of 2
+Taken at least once:0.00% of 2
+Calls executed:0.00% of 4
+Creating 'qjsonobject.h.gcov'
+
+File 'C:/Qt/Qt5.14.2/5.14.2/mingw73_64/include/QtCore/qjsonarray.h'
+Lines executed:100.00% of 6
+No branches
+Calls executed:100.00% of 6
+Creating 'qjsonarray.h.gcov'
+
+File 'C:/Qt/Qt5.14.2/5.14.2/mingw73_64/include/QtCore/qjsonvalue.h'
+Lines executed:62.50% of 8
+Branches executed:0.00% of 2
+Taken at least once:0.00% of 2
+Calls executed:37.50% of 8
+Creating 'qjsonvalue.h.gcov'
+
+File 'C:/Qt/Qt5.14.2/5.14.2/mingw73_64/include/QtCore/qiodevice.h'
+Lines executed:0.00% of 2
+No branches
+Calls executed:0.00% of 3
+Creating 'qiodevice.h.gcov'
+
+File 'C:/Qt/Qt5.14.2/5.14.2/mingw73_64/include/QtCore/qdatetime.h'
+Lines executed:36.36% of 11
+Branches executed:0.00% of 4
+Taken at least once:0.00% of 4
+Calls executed:0.00% of 4
+Creating 'qdatetime.h.gcov'
+
+File 'C:/Qt/Qt5.14.2/5.14.2/mingw73_64/include/QtCore/qstringlist.h'
+Lines executed:0.00% of 2
+No branches
+Calls executed:0.00% of 2
+Creating 'qstringlist.h.gcov'
+
+File 'C:/Qt/Qt5.14.2/5.14.2/mingw73_64/include/QtCore/qhashfunctions.h'
+Lines executed:100.00% of 1
+No branches
+No calls
+Creating 'qhashfunctions.h.gcov'
+
+File 'C:/Qt/Qt5.14.2/5.14.2/mingw73_64/include/QtCore/qstring.h'
+Lines executed:43.59% of 39
+Branches executed:30.77% of 26
+Taken at least once:15.38% of 26
+Calls executed:40.54% of 37
+Creating 'qstring.h.gcov'
+
+File 'C:/Qt/Qt5.14.2/5.14.2/mingw73_64/include/QtCore/qbytearray.h'
+Lines executed:61.54% of 13
+Branches executed:80.00% of 10
+Taken at least once:60.00% of 10
+Calls executed:25.00% of 4
+Creating 'qbytearray.h.gcov'
+
+File 'C:/Qt/Qt5.14.2/5.14.2/mingw73_64/include/QtCore/qrefcount.h'
+Lines executed:0.00% of 19
+Branches executed:0.00% of 12
+Taken at least once:0.00% of 12
+Calls executed:0.00% of 6
+Creating 'qrefcount.h.gcov'
+
+File 'C:/Qt/Qt5.14.2/5.14.2/mingw73_64/include/QtCore/qchar.h'
+Lines executed:50.00% of 2
+No branches
+No calls
+Creating 'qchar.h.gcov'
+
+File 'C:/Qt/Qt5.14.2/Tools/mingw730_64/lib/gcc/x86_64-w64-mingw32/7.3.0/include/c++/limits'
+Lines executed:0.00% of 1
+No branches
+No calls
+Creating 'limits.gcov'
+
+File 'C:/Qt/Qt5.14.2/Tools/mingw730_64/lib/gcc/x86_64-w64-mingw32/7.3.0/include/c++/new'
+Lines executed:0.00% of 3
+No branches
+No calls
+Creating 'new.gcov'
+

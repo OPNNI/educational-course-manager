@@ -1,0 +1,12 @@
+Qt Test: 67 passed (65 scenarios + init/cleanup), 0 failed, 0 skipped.
+CTest: 1/1 passed.
+
+CourseModel logic, GCC gcov7.3, --coverage -O0 -g:
+coursemodel.cpp: 364/364 executable lines = 100.00%
+coursemodel.h: 7/8 executable lines = 87.50%
+Combined own model files: 371/372 = 99.73%
+
+GUI, tests and library headers excluded. Line coverage does not imply full branch coverage.
+Raw output: gcov.txt. Annotated coursemodel.cpp.gcov and coursemodel.h.gcov are included here.
+
+Project paths in the logs are relative to CourseManager; measured results are unchanged.
