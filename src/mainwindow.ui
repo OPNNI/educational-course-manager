@@ -1,0 +1,279 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+  <class>MainWindow</class>
+  <widget class="QMainWindow" name="MainWindow">
+    <property name="geometry"><rect><x>0</x><y>0</y><width>1080</width><height>720</height></rect></property>
+    <property name="minimumSize"><size><width>960</width><height>650</height></size></property>
+    <property name="windowTitle"><string>Система управления образовательными курсами</string></property>
+    <property name="font"><font><family>Segoe UI</family><pointsize>10</pointsize></font></property>
+    <widget class="QWidget" name="centralWidget">
+      <layout class="QVBoxLayout" name="mainLayout">
+        <item>
+          <widget class="QStackedWidget" name="pages">
+            <widget class="QWidget" name="loginPage">
+              <layout class="QVBoxLayout" name="loginLayout">
+                <item>
+                  <spacer name="loginTop">
+                    <property name="orientation"><enum>Qt::Vertical</enum></property>
+                    <property name="sizeHint" stdset="0"><size><width>20</width><height>80</height></size></property>
+                  </spacer>
+                </item>
+                <item alignment="Qt::AlignHCenter">
+                  <widget class="QGroupBox" name="loginBox">
+                    <property name="minimumHeight"><number>240</number></property>
+                    <property name="title"><string>Образовательные курсы — вход</string></property>
+                    <property name="minimumSize"><size><width>420</width><height>0</height></size></property>
+                    <property name="maximumSize"><size><width>560</width><height>16777215</height></size></property>
+                    <layout class="QFormLayout" name="loginForm">
+                      <item row="0" column="0">
+                        <widget class="QLabel" name="loginLabel">
+                          <property name="text"><string>Логин</string></property>
+                        </widget>
+                      </item>
+                      <item row="0" column="1">
+                        <widget class="QLineEdit" name="loginEdit" />
+                      </item>
+                      <item row="1" column="0">
+                        <widget class="QLabel" name="passwordLabel">
+                          <property name="text"><string>Пароль</string></property>
+                        </widget>
+                      </item>
+                      <item row="1" column="1">
+                        <widget class="QLineEdit" name="passwordEdit">
+                          <property name="echoMode"><enum>QLineEdit::Password</enum></property>
+                        </widget>
+                      </item>
+                      <item row="2" column="0" colspan="2">
+                        <widget class="QPushButton" name="loginButton">
+                          <property name="text"><string>Войти</string></property>
+                          <property name="default"><bool>true</bool></property>
+                        </widget>
+                      </item>
+                      <item row="3" column="0" colspan="2">
+                        <widget class="QLabel" name="loginHint">
+                        <property name="minimumHeight"><number>60</number></property>
+                          <property name="text"><string>Учебная локальная система. Учётные записи приведены в README.</string></property>
+                          <property name="wordWrap"><bool>true</bool></property>
+                        </widget>
+                      </item>
+                    </layout>
+                  </widget>
+                </item>
+                <item>
+                  <spacer name="loginBottom">
+                    <property name="orientation"><enum>Qt::Vertical</enum></property>
+                    <property name="sizeHint" stdset="0"><size><width>20</width><height>100</height></size></property>
+                  </spacer>
+                </item>
+              </layout>
+            </widget>
+            <widget class="QWidget" name="workspacePage">
+              <layout class="QVBoxLayout" name="workspaceLayout">
+                <item>
+                  <layout class="QHBoxLayout" name="userLayout">
+                    <item>
+                      <widget class="QLabel" name="userLabel">
+                        <property name="text"><string>Личный кабинет</string></property>
+                        <property name="font"><font><pointsize>13</pointsize><bold>true</bold></font></property>
+                      </widget>
+                    </item>
+                    <item>
+                      <widget class="QPushButton" name="logoutButton">
+                        <property name="text"><string>Выйти из учётной записи</string></property>
+                      </widget>
+                    </item>
+                  </layout>
+                </item>
+                <item>
+                  <layout class="QHBoxLayout" name="courseLayout">
+                    <item>
+                      <widget class="QLabel" name="courseLabel">
+                        <property name="text"><string>Текущий курс:</string></property>
+                      </widget>
+                    </item>
+                    <item>
+                      <widget class="QComboBox" name="courseCombo" />
+                    </item>
+                  </layout>
+                </item>
+                <item>
+                  <widget class="QLabel" name="summaryLabel">
+                    <property name="text"><string /></property>
+                    <property name="wordWrap"><bool>true</bool></property>
+                  </widget>
+                </item>
+                <item>
+                  <widget class="QTabWidget" name="tabs">
+                    <widget class="QWidget" name="coursesPage">
+                      <attribute name="title"><string>Курсы</string></attribute>
+                      <layout class="QVBoxLayout" name="coursesLayout">
+                        <item>
+                          <widget class="QTableWidget" name="coursesTable" />
+                        </item>
+                        <item>
+                          <layout class="QHBoxLayout" name="coursesActions">
+                            <item>
+                              <widget class="QPushButton" name="addCourseButton">
+                                <property name="text"><string>Добавить курс</string></property>
+                              </widget>
+                            </item>
+                            <item>
+                              <widget class="QPushButton" name="editCourseButton">
+                                <property name="text"><string>Изменить</string></property>
+                              </widget>
+                            </item>
+                            <item>
+                              <widget class="QPushButton" name="removeCourseButton">
+                                <property name="text"><string>Удалить</string></property>
+                              </widget>
+                            </item>
+                            <item>
+                              <spacer name="coursesSpacer">
+                                <property name="orientation"><enum>Qt::Horizontal</enum></property>
+                                <property name="sizeHint" stdset="0"><size><width>40</width><height>20</height></size></property>
+                              </spacer>
+                            </item>
+                          </layout>
+                        </item>
+                      </layout>
+                    </widget>
+                    <widget class="QWidget" name="planPage">
+                      <attribute name="title"><string>Учебный план</string></attribute>
+                      <layout class="QVBoxLayout" name="planLayout">
+                        <item>
+                          <widget class="QTableWidget" name="planTable" />
+                        </item>
+                        <item>
+                          <layout class="QHBoxLayout" name="planActions">
+                            <item>
+                              <widget class="QPushButton" name="addPlanButton">
+                                <property name="text"><string>Добавить тему</string></property>
+                              </widget>
+                            </item>
+                            <item>
+                              <widget class="QPushButton" name="editPlanButton">
+                                <property name="text"><string>Изменить</string></property>
+                              </widget>
+                            </item>
+                            <item>
+                              <widget class="QPushButton" name="removePlanButton">
+                                <property name="text"><string>Удалить</string></property>
+                              </widget>
+                            </item>
+                            <item>
+                              <spacer name="planSpacer">
+                                <property name="orientation"><enum>Qt::Horizontal</enum></property>
+                                <property name="sizeHint" stdset="0"><size><width>40</width><height>20</height></size></property>
+                              </spacer>
+                            </item>
+                          </layout>
+                        </item>
+                      </layout>
+                    </widget>
+                    <widget class="QWidget" name="lessonsPage">
+                      <attribute name="title"><string>Расписание</string></attribute>
+                      <layout class="QVBoxLayout" name="lessonsLayout">
+                        <item>
+                          <widget class="QTableWidget" name="lessonsTable" />
+                        </item>
+                        <item>
+                          <layout class="QHBoxLayout" name="lessonsActions">
+                            <item>
+                              <widget class="QPushButton" name="addLessonButton">
+                                <property name="text"><string>Добавить занятие</string></property>
+                              </widget>
+                            </item>
+                            <item>
+                              <widget class="QPushButton" name="editLessonButton">
+                                <property name="text"><string>Изменить</string></property>
+                              </widget>
+                            </item>
+                            <item>
+                              <widget class="QPushButton" name="removeLessonButton">
+                                <property name="text"><string>Удалить</string></property>
+                              </widget>
+                            </item>
+                            <item>
+                              <spacer name="lessonsSpacer">
+                                <property name="orientation"><enum>Qt::Horizontal</enum></property>
+                                <property name="sizeHint" stdset="0"><size><width>40</width><height>20</height></size></property>
+                              </spacer>
+                            </item>
+                          </layout>
+                        </item>
+                      </layout>
+                    </widget>
+                    <widget class="QWidget" name="gradesPage">
+                      <attribute name="title"><string>Успеваемость</string></attribute>
+                      <layout class="QVBoxLayout" name="gradesLayout">
+                        <item>
+                          <widget class="QTableWidget" name="gradesTable" />
+                        </item>
+                        <item>
+                          <layout class="QHBoxLayout" name="gradesActions">
+                            <item>
+                              <widget class="QPushButton" name="addGradeButton">
+                                <property name="text"><string>Выставить оценку</string></property>
+                              </widget>
+                            </item>
+                            <item>
+                              <widget class="QPushButton" name="editGradeButton">
+                                <property name="text"><string>Изменить</string></property>
+                              </widget>
+                            </item>
+                            <item>
+                              <widget class="QPushButton" name="removeGradeButton">
+                                <property name="text"><string>Удалить</string></property>
+                              </widget>
+                            </item>
+                            <item>
+                              <spacer name="gradesSpacer">
+                                <property name="orientation"><enum>Qt::Horizontal</enum></property>
+                                <property name="sizeHint" stdset="0"><size><width>40</width><height>20</height></size></property>
+                              </spacer>
+                            </item>
+                          </layout>
+                        </item>
+                      </layout>
+                    </widget>
+                    <widget class="QWidget" name="studentsPage">
+                      <attribute name="title"><string>Студенты</string></attribute>
+                      <layout class="QVBoxLayout" name="studentsLayout">
+                        <item>
+                          <widget class="QTableWidget" name="studentsTable" />
+                        </item>
+                        <item>
+                          <layout class="QHBoxLayout" name="studentsActions">
+                            <item>
+                              <widget class="QPushButton" name="enrollButton">
+                                <property name="text"><string>Записать студента</string></property>
+                              </widget>
+                            </item>
+                            <item>
+                              <widget class="QPushButton" name="removeStudentButton">
+                                <property name="text"><string>Отчислить с курса</string></property>
+                              </widget>
+                            </item>
+                            <item>
+                              <spacer name="studentsSpacer">
+                                <property name="orientation"><enum>Qt::Horizontal</enum></property>
+                                <property name="sizeHint" stdset="0"><size><width>40</width><height>20</height></size></property>
+                              </spacer>
+                            </item>
+                          </layout>
+                        </item>
+                      </layout>
+                    </widget>
+                  </widget>
+                </item>
+              </layout>
+            </widget>
+          </widget>
+        </item>
+      </layout>
+    </widget>
+    <widget class="QStatusBar" name="statusbar" />
+  </widget>
+  <resources />
+  <connections />
+</ui>
